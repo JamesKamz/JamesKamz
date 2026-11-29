@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/james-kamz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:jameskamzk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://jameskamz.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://jameskamz.tech"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.upwork.com/freelancers/~01a82a13afeddb700e"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
   <a href="https://www.youtube.com/@JamesKamz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
@@ -50,7 +50,7 @@ const james = {
 | 👕 **[ELE Afrika](https://eleafrika.com/)** · 2025 | Print-on-demand platform for Africa: creators sell designs with zero stock, the platform prints, packs and ships. 4 user roles, each with its own dashboard. | Next.js · Django REST Framework · PostgreSQL |
 | 🏥 **[KONDZIMO](https://kondzimo-web.onrender.com/)** · 2026 | Patients describe their need on Telegram and the AI routes them to the right healthcare facility. **🏆 Audience Award — TECH X SANTE Challenge (Togo Data Lab).** | Next.js · FastAPI · Python · Telegram Bot API · AI |
 | 🏪 **B2B multi-vendor marketplace** | Marketplace for a security & telecom company: storefront, seller space (products, promos, orders, stats) and global admin with RBAC. *(client kept anonymous)* | Full-stack · RBAC · Dashboards · Analytics |
-| 💼 **[Portfolio + admin](https://github.com/JamesKamz/JamesKamz.github.io)** · 2026 | My own site, built like a product: FR/EN/AR, streaming AI assistant (Claude) that books calls, multi-currency budget estimator, full CMS/admin, analytics, unit + E2E tests, CI. | Next.js 16 · TypeScript · Prisma · PostgreSQL · Auth.js · Claude API · Vitest · Playwright |
+| 💼 **[Portfolio + admin](https://jameskamz.tech/)** · 2026 | My own site, built like a product: FR/EN/AR, streaming AI assistant (Claude) that books calls, multi-currency budget estimator, full CMS/admin, analytics, unit + E2E tests, CI. | Next.js 16 · TypeScript · Prisma · PostgreSQL · Auth.js · Claude API · Vitest · Playwright |
 | 📦 **Lucky Market** | Full Odoo ERP rollout: POS, sales, purchasing, inventory, invoicing, CRM and dashboards in one system. | Odoo · Python |
 
 <details>
